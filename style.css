@@ -695,7 +695,7 @@ a:focus-visible {
 }
 
 /* footer */
-.app-footer {
+.footer {
     width: min(1180px, calc(100% - 40px));
     margin: 0 auto;
     padding: 18px 0 26px;
@@ -763,7 +763,7 @@ a:focus-visible {
 @media (max-width: 760px) {
     .app-header,
     .main-content,
-    .app-footer {
+    .footer {
         width: min(100% - 28px, 1180px);
     }
 
