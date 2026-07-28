@@ -15,12 +15,14 @@
 <body>
     <a class="skip-link" href="#relogio">Ir para o relógio</a>
 
+    <!-- efeitos de fundo -->
     <div class="background-effects" aria-hidden="true">
         <span class="orb orb-one"></span>
         <span class="orb orb-two"></span>
         <span class="grid"></span>
     </div>
 
+    <!-- header -->
     <header class="app-header">
         <a class="brand" href="#" aria-label="Relógio Digital — início">
             <span class="brand-icon" aria-hidden="true">
@@ -36,6 +38,7 @@
             </span>
         </a>
 
+        <!-- controles -->
         <div class="header-actions" aria-label="Preferências do relógio">
             <button
                 class="control-button"
@@ -61,8 +64,10 @@
         </div>
     </header>
 
+    <!-- conteudo principal -->
     <main class="main-content">
         <section class="clock-panel" id="relogio" aria-labelledby="page-title">
+            <!-- status -->
             <div class="panel-top">
                 <div class="greeting">
                     <span class="greeting-icon" id="greeting-icon" aria-hidden="true">🌙</span>
@@ -75,12 +80,14 @@
                 </div>
             </div>
 
+            <!-- apresentacao -->
             <div class="intro">
                 <p class="eyebrow">Seu momento, agora</p>
                 <h1 id="page-title">Relógio Digital</h1>
                 <p class="subtitle">Hora local precisa, atualizada em tempo real.</p>
             </div>
 
+            <!-- relogio -->
             <div
                 class="clock"
                 id="clock-display"
@@ -119,6 +126,7 @@
                 <span class="sr-only" id="accessible-time">00 horas, 00 minutos e 00 segundos</span>
             </div>
 
+            <!-- progresso dos segundos -->
             <div
                 class="seconds-progress"
                 id="seconds-progress"
@@ -131,6 +139,7 @@
                 <span></span>
             </div>
 
+            <!-- data atual -->
             <section class="date-card" aria-label="Data atual">
                 <div class="calendar-icon" aria-hidden="true">
                     <span></span>
@@ -143,6 +152,7 @@
                 </div>
             </section>
 
+            <!-- informacoes -->
             <section class="info-grid" aria-label="Informações do relógio">
                 <article class="info-card">
                     <span class="info-icon" aria-hidden="true">
@@ -189,11 +199,11 @@
         </section>
     </main>
 
+    <!-- footer -->
     <footer class="app-footer">
         <p>© 2026 Marcos Alexandre. Todos os direitos reservados.</p>
     </footer>
 
     <script src="script.js"></script>
 </body>
-
 </html>

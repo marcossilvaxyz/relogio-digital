@@ -1,3 +1,4 @@
+/* variaveis */
 :root {
     color-scheme: dark;
 
@@ -27,6 +28,7 @@
     --transition: 220ms ease;
 }
 
+/* cores dos periodos */
 body[data-period="morning"] {
     --accent: #f59e0b;
     --accent-rgb: 245, 158, 11;
@@ -48,6 +50,7 @@ body[data-period="night"] {
     --accent-secondary-rgb: 192, 132, 252;
 }
 
+/* tema claro */
 body.light {
     color-scheme: light;
 
@@ -67,6 +70,7 @@ body.light {
     --shadow: 0 35px 100px rgba(65, 72, 110, 0.2);
 }
 
+/* configuracoes gerais */
 * {
     margin: 0;
     padding: 0;
@@ -111,6 +115,7 @@ a:focus-visible {
     outline-offset: 3px;
 }
 
+/* acessibilidade */
 .skip-link {
     position: fixed;
     top: 12px;
@@ -143,6 +148,7 @@ a:focus-visible {
     border: 0;
 }
 
+/* efeitos de fundo */
 .background-effects {
     position: fixed;
     inset: 0;
@@ -187,6 +193,7 @@ a:focus-visible {
     animation-delay: -7s;
 }
 
+/* header */
 .app-header {
     width: min(1180px, calc(100% - 40px));
     margin: 0 auto;
@@ -242,6 +249,7 @@ a:focus-visible {
     font-size: 0.72rem;
 }
 
+/* controles */
 .header-actions {
     display: flex;
     gap: 10px;
@@ -301,12 +309,14 @@ a:focus-visible {
     font-weight: 650;
 }
 
+/* conteudo principal */
 .main-content {
     width: min(1180px, calc(100% - 40px));
     margin: auto;
     padding: 28px 0 38px;
 }
 
+/* painel do relogio */
 .clock-panel {
     position: relative;
     isolation: isolate;
@@ -345,6 +355,7 @@ a:focus-visible {
     filter: blur(80px);
 }
 
+/* status */
 .panel-top {
     display: flex;
     align-items: center;
@@ -403,6 +414,7 @@ a:focus-visible {
     animation: pulse 2s ease-out infinite;
 }
 
+/* apresentacao */
 .intro {
     margin-bottom: clamp(30px, 4.5vw, 52px);
     text-align: center;
@@ -430,6 +442,7 @@ a:focus-visible {
     font-size: clamp(0.9rem, 2vw, 1rem);
 }
 
+/* relogio */
 .clock {
     position: relative;
     display: grid;
@@ -532,6 +545,7 @@ a:focus-visible {
     letter-spacing: 0.08em;
 }
 
+/* progresso dos segundos */
 .seconds-progress {
     overflow: hidden;
     width: min(100%, 850px);
@@ -551,6 +565,7 @@ a:focus-visible {
     transition: width 180ms linear;
 }
 
+/* data atual */
 .date-card {
     display: flex;
     align-items: center;
@@ -607,6 +622,7 @@ a:focus-visible {
     font-size: clamp(0.75rem, 1.8vw, 0.88rem);
 }
 
+/* informacoes */
 .info-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -678,6 +694,7 @@ a:focus-visible {
     white-space: nowrap;
 }
 
+/* footer */
 .app-footer {
     width: min(1180px, calc(100% - 40px));
     margin: 0 auto;
@@ -687,6 +704,7 @@ a:focus-visible {
     text-align: center;
 }
 
+/* animacoes */
 .time-box.update .digit-surface {
     animation: digit-update 320ms ease;
 }
@@ -741,6 +759,7 @@ a:focus-visible {
     }
 }
 
+/* tablet */
 @media (max-width: 760px) {
     .app-header,
     .main-content,
@@ -769,6 +788,7 @@ a:focus-visible {
     }
 }
 
+/* celular */
 @media (max-width: 540px) {
     .brand-text small,
     .button-label {
@@ -849,6 +869,7 @@ a:focus-visible {
     }
 }
 
+/* celulares pequenos */
 @media (max-width: 370px) {
     .app-header {
         gap: 10px;
@@ -886,6 +907,7 @@ a:focus-visible {
     }
 }
 
+/* reduzir animacoes */
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
