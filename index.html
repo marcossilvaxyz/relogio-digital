@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Relógio digital com hora local, data, fuso horário e opções de personalização.">
+    <meta name="theme-color" content="#080b14">
+
+    <title>Relógio Digital</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#relogio">Ir para o relógio</a>
+
+    <div class="background-effects" aria-hidden="true">
+        <span class="orb orb-one"></span>
+        <span class="orb orb-two"></span>
+        <span class="grid"></span>
+    </div>
+
+    <header class="app-header">
+        <a class="brand" href="#" aria-label="Relógio Digital — início">
+            <span class="brand-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="8.5"></circle>
+                    <path d="M12 7.5V12l3 2"></path>
+                </svg>
+            </span>
+
+            <span class="brand-text">
+                <strong>Tempo</strong>
+                <small>Relógio digital</small>
+            </span>
+        </a>
+
+        <div class="header-actions" aria-label="Preferências do relógio">
+            <button
+                class="control-button"
+                id="format-toggle"
+                type="button"
+                aria-pressed="false"
+                aria-label="Alterar formato do relógio"
+            >
+                <span class="control-icon format-icon" id="format-icon" aria-hidden="true">24</span>
+                <span class="button-label" id="clock-format">24 horas</span>
+            </button>
+
+            <button
+                class="control-button"
+                id="theme-toggle"
+                type="button"
+                aria-pressed="false"
+                aria-label="Ativar tema claro"
+            >
+                <span class="control-icon theme-icon" id="theme-icon" aria-hidden="true">☾</span>
+                <span class="button-label" id="theme-label">Tema escuro</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="clock-panel" id="relogio" aria-labelledby="page-title">
+            <div class="panel-top">
+                <div class="greeting">
+                    <span class="greeting-icon" id="greeting-icon" aria-hidden="true">🌙</span>
+                    <p id="greeting-text">Boa noite</p>
+                </div>
+
+                <div class="live-status">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    Ao vivo
+                </div>
+            </div>
+
+            <div class="intro">
+                <p class="eyebrow">Seu momento, agora</p>
+                <h1 id="page-title">Relógio Digital</h1>
+                <p class="subtitle">Hora local precisa, atualizada em tempo real.</p>
+            </div>
+
+            <div
+                class="clock"
+                id="clock-display"
+                role="timer"
+                aria-label="Horário atual"
+            >
+                <div class="time-box">
+                    <div class="digit-surface">
+                        <span id="hours" aria-hidden="true">00</span>
+                        <span class="surface-shine" aria-hidden="true"></span>
+                    </div>
+                    <small>Horas</small>
+                </div>
+
+                <span class="separator" aria-hidden="true">:</span>
+
+                <div class="time-box">
+                    <div class="digit-surface">
+                        <span id="minutes" aria-hidden="true">00</span>
+                        <span class="surface-shine" aria-hidden="true"></span>
+                    </div>
+                    <small>Minutos</small>
+                </div>
+
+                <span class="separator" aria-hidden="true">:</span>
+
+                <div class="time-box seconds-box">
+                    <div class="digit-surface">
+                        <span id="seconds" aria-hidden="true">00</span>
+                        <span class="surface-shine" aria-hidden="true"></span>
+                    </div>
+                    <small>Segundos</small>
+                </div>
+
+                <span class="period" id="period" aria-hidden="true" hidden>PM</span>
+                <span class="sr-only" id="accessible-time">00 horas, 00 minutos e 00 segundos</span>
+            </div>
+
+            <div
+                class="seconds-progress"
+                id="seconds-progress"
+                role="progressbar"
+                aria-label="Progresso do minuto atual"
+                aria-valuemin="0"
+                aria-valuemax="59"
+                aria-valuenow="0"
+            >
+                <span></span>
+            </div>
+
+            <section class="date-card" aria-label="Data atual">
+                <div class="calendar-icon" aria-hidden="true">
+                    <span></span>
+                    <strong id="calendar-day">01</strong>
+                </div>
+
+                <div class="date-text">
+                    <p id="day">Segunda-feira</p>
+                    <p id="full-date">1 de janeiro de 2026</p>
+                </div>
+            </section>
+
+            <section class="info-grid" aria-label="Informações do relógio">
+                <article class="info-card">
+                    <span class="info-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="12" r="8.5"></circle>
+                            <path d="M3.8 9h16.4M3.8 15h16.4M12 3.5c2.1 2.3 3.2 5.1 3.2 8.5S14.1 18.2 12 20.5M12 3.5C9.9 5.8 8.8 8.6 8.8 12s1.1 6.2 3.2 8.5"></path>
+                        </svg>
+                    </span>
+
+                    <span class="info-content">
+                        <small>Fuso horário</small>
+                        <strong id="timezone">America/Sao Paulo</strong>
+                    </span>
+                </article>
+
+                <article class="info-card">
+                    <span class="info-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M5 5.5h14M5 9.5h14M5 14.5h8M5 18.5h8"></path>
+                            <path d="m16 16.5 2 2 3-4"></path>
+                        </svg>
+                    </span>
+
+                    <span class="info-content">
+                        <small>Formato atual</small>
+                        <strong id="format-info">24 horas</strong>
+                    </span>
+                </article>
+
+                <article class="info-card">
+                    <span class="info-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="12" r="8.5"></circle>
+                            <path d="M12 7.5V12l3.5 2M16.8 5.2l1.5-1.5"></path>
+                        </svg>
+                    </span>
+
+                    <span class="info-content">
+                        <small>Diferença UTC</small>
+                        <strong id="utc-offset">GMT−03:00</strong>
+                    </span>
+                </article>
+            </section>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        <p>© 2026 Marcos Alexandre. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
